@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+:root {
+  --primary-blue: #2E5AA7;
+  --sky-blue: #86C5FF;
+}
+
+body {
+  background-color: white; /* สีน้ำเงินเข้มเกือบดำเพื่อให้ดูแพง */
+  color: white;
+  min-height: 100vh;
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* สร้างคลาสโปร่งแสงไว้ใช้ซ้ำในไฟล์ JS ได้เลย */
+.glass-effect {
+  background-color: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}

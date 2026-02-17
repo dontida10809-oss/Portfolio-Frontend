@@ -17,6 +17,11 @@ export default function Home() {
       title: "CRAFT BOOK - Project",
       image: "images/03.jpg",
       projectUrl: "https://comsci-rmutp.com/2568gp22/craftebook/login.php"
+    },
+    {
+      title: "TODOS - Project",
+      image: "images/05.jpg",
+      projectUrl: "https://front-end-todos.vercel.app/"
     }
   ];
 

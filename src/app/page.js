@@ -48,7 +48,7 @@ export default function Home() {
               My gateway to <br/> unlimited <span className="text-[#86C5FF]">creativity</span>
             </h1>
             <p className="mt-6 text-gray-200 max-w-2xl text-lg hidden md:block leading-relaxed">
-              สวัสดีค่ะ <span className="text-[#86C5FF] font-bold">นางสาวดลธิดา กล้าแข็ง (ฝ้าย)</span> นักศึกษาชั้นปีที่ 3 คณะวิทยาศาสตร์และเทคโนโลยี สาขาวิทยาการคอมพิวเตอร์ กำลังมองหาโอกาสฝึกงานในตำแหน่ง Frontend Developer 
+              สวัสดีค่ะ <span className="text-[#86C5FF] font-bold">นางสาวดลธิดา กล้าแข็ง (ฝ้าย)</span> นักศึกษาชั้นปีที่ 3 คณะวิทยาศาสตร์และเทคโนโลยี สาขาวิทยาการคอมพิวเตอร์ หวังเป็นอย่างยิ่งว่าจะได้ฝึกงานร่วมกับบริษัทที่มีความมุ่งมั่นในการสร้างสรรค์ผลงานที่มีคุณภาพและนวัตกรรมค่ะ
             </p>
           </div>
         </section>

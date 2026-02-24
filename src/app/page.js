@@ -22,6 +22,11 @@ export default function Home() {
       title: "TODOS - Project",
       image: "images/05.jpg",
       projectUrl: "https://front-end-todos.vercel.app/"
+    },
+    {
+      title: "ระบบ AI แนะนำการแต่งกายตามโอกาสและสีมงคล 2569",
+      image: "images/06.jpg",
+      projectUrl: "https://web-ai-cloth-pkmzt5awtupkqnhcbp8eys.streamlit.app/"
     }
   ];
 

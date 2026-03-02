@@ -27,7 +27,13 @@ export default function Home() {
       title: "ระบบ AI แนะนำการแต่งกายตามโอกาสและสีมงคล 2569",
       image: "images/06.jpg",
       projectUrl: "https://web-ai-cloth-pkmzt5awtupkqnhcbp8eys.streamlit.app/"
+    },
+    {
+      title: "ระบบจัดการคลังสินค้าโรงสีข้าว localStorage",
+      image: "images/07.jpg",
+      projectUrl: "https://rice-mill-manage.vercel.app/"
     }
+
   ];
 
   return (
